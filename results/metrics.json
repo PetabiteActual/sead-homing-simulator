@@ -1,0 +1,144 @@
+{
+  "n_runs": 50,
+  "planners": {
+    "straight": {
+      "survival_rate": 0.26,
+      "hvt_kill_rate": 0.18,
+      "avg_exposure_s": 177.77400000000108,
+      "avg_risk_integral": 30486.787324203797,
+      "avg_length_km": 24.09965948070389
+    },
+    "astar": {
+      "survival_rate": 0.3,
+      "hvt_kill_rate": 0.26,
+      "avg_exposure_s": 131.5299999999994,
+      "avg_risk_integral": 11296.322394030843,
+      "avg_length_km": 35.65390979686693
+    },
+    "theta_star": {
+      "survival_rate": 0.38,
+      "hvt_kill_rate": 0.34,
+      "avg_exposure_s": 134.63799999999824,
+      "avg_risk_integral": 11001.965458853414,
+      "avg_length_km": 34.4845076352516
+    }
+  },
+  "estimators": {
+    "ekf": {
+      "median_final_err_m": 461.97327782465936,
+      "median_crlb_m": 55.984180599549006,
+      "mean_time_to_fix_s": 471.6333333333721,
+      "hvt_kill_rate": 0.1,
+      "decoy_reject_rate": 0.88
+    },
+    "ukf": {
+      "median_final_err_m": 276.8197710973731,
+      "median_crlb_m": 84.23570497393838,
+      "mean_time_to_fix_s": 458.4600000000358,
+      "hvt_kill_rate": 0.14,
+      "decoy_reject_rate": 0.86
+    },
+    "rpekf": {
+      "median_final_err_m": 111.87050542603959,
+      "median_crlb_m": 88.29666516346497,
+      "mean_time_to_fix_s": 456.3375000000352,
+      "hvt_kill_rate": 0.14,
+      "decoy_reject_rate": 0.88
+    },
+    "coop_rpekf": {
+      "median_final_err_m": 83.84348882868721,
+      "median_crlb_m": 29.208511330439883,
+      "mean_time_to_fix_s": 340.16857142858197,
+      "hvt_kill_rate": 0.24,
+      "decoy_reject_rate": 0.96
+    }
+  },
+  "guidance": {
+    "continuous": {
+      "pp": {
+        "cep_m": 30.550324677867707,
+        "kill_rate": 0.18,
+        "survival_rate": 0.44,
+        "avg_impact_angle_deg": 20.8272955807356
+      },
+      "tpn": {
+        "cep_m": 13.628488482226311,
+        "kill_rate": 0.3,
+        "survival_rate": 0.42,
+        "avg_impact_angle_deg": 27.277305744843915
+      },
+      "ogl": {
+        "cep_m": 5.085291225912367,
+        "kill_rate": 0.28,
+        "survival_rate": 0.36,
+        "avg_impact_angle_deg": 67.88085134913916
+      }
+    },
+    "emcon_blink": {
+      "pp": {
+        "cep_m": 28.03411594073509,
+        "kill_rate": 0.14,
+        "survival_rate": 0.36,
+        "avg_impact_angle_deg": 33.24990367178031
+      },
+      "tpn": {
+        "cep_m": 18.02135037218951,
+        "kill_rate": 0.16,
+        "survival_rate": 0.28,
+        "avg_impact_angle_deg": 27.788667258336666
+      },
+      "ogl": {
+        "cep_m": 9.154062602514236,
+        "kill_rate": 0.14,
+        "survival_rate": 0.26,
+        "avg_impact_angle_deg": 58.01945461897807
+      }
+    },
+    "shoot_and_scoot": {
+      "pp": {
+        "cep_m": 25.81857755098939,
+        "kill_rate": 0.48,
+        "survival_rate": 0.9,
+        "avg_impact_angle_deg": 25.02085886924925
+      },
+      "tpn": {
+        "cep_m": 15.456686344767013,
+        "kill_rate": 0.56,
+        "survival_rate": 0.86,
+        "avg_impact_angle_deg": 31.36634618435385
+      },
+      "ogl": {
+        "cep_m": 14.611605834357967,
+        "kill_rate": 0.22,
+        "survival_rate": 0.54,
+        "avg_impact_angle_deg": 43.32385672753156
+      }
+    }
+  },
+  "modes": {
+    "harop_solo": {
+      "hvt_kill_rate": 0.18,
+      "tor_suppress_rate": 0.0,
+      "survival_rate": 0.28,
+      "cep_m": 6.167561318661278,
+      "avg_mission_time_s": 449.37200000003367,
+      "avg_exposure_s": 183.4639999999987
+    },
+    "harop_coop": {
+      "hvt_kill_rate": 0.44,
+      "tor_suppress_rate": 0.3,
+      "survival_rate": 0.54,
+      "cep_m": 5.528055481982622,
+      "avg_mission_time_s": 453.6140000000346,
+      "avg_exposure_s": 319.63799999999566
+    },
+    "aargm_er": {
+      "hvt_kill_rate": 0.76,
+      "tor_suppress_rate": 0.0,
+      "survival_rate": 0.76,
+      "cep_m": 9.561908205933694,
+      "avg_mission_time_s": 38.87200000000028,
+      "avg_exposure_s": 37.046000000000255
+    }
+  }
+}

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sead-homing-simulator"
+version = "0.1.0"
+description = "3D Autonomous SEAD, Multi-Band Passive Homing & Layered Eastern IADS GNC Simulator with GPU 3D Tactical Display and Tacview 2.2 ACMI Export."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "moderngl>=5.10",
+    "pygame>=2.6",
+    "pillow>=10.3",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
